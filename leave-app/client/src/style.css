@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,sans-serif;background:#f5f7f8;color:#1c2b33}
+main{max-width:960px;margin:auto;padding:16px}
+h1{font-size:22px}h2{font-size:17px;margin-top:28px}
+header,nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header h1{margin-right:auto}
+nav{border-bottom:1px solid #d5dde1;padding-bottom:10px}
+input,select,button{font:inherit;padding:7px 10px;border:1px solid #bcc8ce;border-radius:6px;background:#fff;color:inherit}
+button{background:#17645a;border-color:#17645a;color:#fff;cursor:pointer;margin:2px}
+button.plain{background:#fff;color:#17645a}
+label{display:grid;gap:3px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.login{display:grid;gap:12px;max-width:320px;margin:12vh auto;padding:16px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #e2e8eb;vertical-align:top}
+.Approved{color:#1b7f3b}.Rejected,.error{color:#b3261e}.Pending{color:#8a5a00}
